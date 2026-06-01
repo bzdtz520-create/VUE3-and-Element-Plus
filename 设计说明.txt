@@ -1,0 +1,11 @@
+运行环境要求：
+       Node.js (v14+)，MySQL (v8.0+)，npm
+配件文件修改位置：
+      后端配置：backend   前端配置：frontend   数据库配置：database
+      后端启动服务：cd backend       npm install        npm run dev   
+      前端启动服务：cd frontend      npm install         npm run serve
+测试地址：
+     前端地址：http://localhost:8080     后端地址：http://localhost:3000    API文档：http://localhost:3000/api-docs
+测试账号密码：
+管理员：账号：admin       密码：123456
+用户：    账号：111          密码：123456
